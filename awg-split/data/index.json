@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-12 10:50 UTC",
+ "generated": "2026-12-08 05:31 UTC",
  "providers": [
   "Anthropic",
   "Telegram",
@@ -18,146 +18,146 @@
  "files": {
   "ru-providers": {
    "v4": {
-    "routes": 122,
+    "routes": 66,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.897
+    "foreignDirect": 0.703
    },
    "v6": {
-    "routes": 25,
+    "routes": 13,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.808
+    "foreignDirect": 0.6875
    }
   },
   "ru-all-1000": {
    "v4": {
-    "routes": 718,
+    "routes": 956,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.1642
+    "foreignDirect": 0.0584
    },
    "v6": {
-    "routes": 957,
+    "routes": 887,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0012
+    "foreignDirect": 0.0011
    }
   },
   "ru-all-2000": {
    "v4": {
-    "routes": 1575,
+    "routes": 1415,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0762
+    "foreignDirect": 0.0418
    },
    "v6": {
-    "routes": 1970,
+    "routes": 1841,
     "homeInVpn": 0.0,
     "foreignDirect": 0.0007
    }
   },
   "ru-all-4000": {
    "v4": {
-    "routes": 3193,
+    "routes": 3075,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0348
+    "foreignDirect": 0.0205
    },
    "v6": {
-    "routes": 3325,
+    "routes": 3118,
     "homeInVpn": 0.0,
     "foreignDirect": 0.0004
    }
   },
   "cis3-providers": {
    "v4": {
-    "routes": 131,
+    "routes": 80,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.9251
+    "foreignDirect": 0.7232
    },
    "v6": {
-    "routes": 25,
+    "routes": 13,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.8081
+    "foreignDirect": 0.6875
    }
   },
   "cis3-all-1000": {
    "v4": {
-    "routes": 774,
+    "routes": 694,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.179
+    "foreignDirect": 0.0848
    },
    "v6": {
-    "routes": 956,
+    "routes": 867,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0013
+    "foreignDirect": 0.0012
    }
   },
   "cis3-all-2000": {
    "v4": {
-    "routes": 1715,
+    "routes": 1516,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0822
+    "foreignDirect": 0.0431
    },
    "v6": {
-    "routes": 1999,
+    "routes": 1852,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0008
+    "foreignDirect": 0.0007
    }
   },
   "cis3-all-4000": {
    "v4": {
-    "routes": 3478,
+    "routes": 3211,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0368
+    "foreignDirect": 0.0212
    },
    "v6": {
-    "routes": 3434,
+    "routes": 3200,
     "homeInVpn": 0.0,
     "foreignDirect": 0.0004
    }
   },
   "cis-providers": {
    "v4": {
-    "routes": 131,
+    "routes": 88,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.928
+    "foreignDirect": 0.7619
    },
    "v6": {
-    "routes": 26,
+    "routes": 13,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.812
+    "foreignDirect": 0.6875
    }
   },
   "cis-all-1000": {
    "v4": {
-    "routes": 799,
+    "routes": 757,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.1896
+    "foreignDirect": 0.0878
    },
    "v6": {
-    "routes": 939,
+    "routes": 839,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0014
+    "foreignDirect": 0.0013
    }
   },
   "cis-all-2000": {
    "v4": {
-    "routes": 1803,
+    "routes": 1619,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0863
+    "foreignDirect": 0.044
    },
    "v6": {
-    "routes": 939,
+    "routes": 1864,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0014
+    "foreignDirect": 0.0008
    }
   },
   "cis-all-4000": {
    "v4": {
-    "routes": 3671,
+    "routes": 3322,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0381
+    "foreignDirect": 0.0219
    },
    "v6": {
-    "routes": 3569,
+    "routes": 3332,
     "homeInVpn": 0.0,
-    "foreignDirect": 0.0005
+    "foreignDirect": 0.0004
    }
   }
  }

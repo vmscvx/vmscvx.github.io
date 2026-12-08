@@ -31,8 +31,11 @@ import sys
 import urllib.request
 from pathlib import Path
 
-COUNTRY_URL = "https://github.com/ebrasha/cidr-ip-ranges-by-country/raw/refs/heads/master/CIDR/{}-{}-Hackers.Zone.txt"
-# Countries that go direct: two-letter codes, any country the repo has a list for.
+COUNTRY_URL = {
+    4: "https://www.ipdeny.com/ipblocks/data/aggregated/{}-aggregated.zone",
+    6: "https://www.ipdeny.com/ipv6/ipaddresses/aggregated/{}-aggregated.zone",
+}
+# Countries that go direct: two-letter codes, any country IPdeny has a list for.
 # Worth adding only for countries whose services you actually use (they break or slow down over VPN).
 # Cost in --mode providers is small (RU 109 routes, +BY+KZ 118, +the rest of the CIS 118), but in --mode all
 # every code inflates the exact list (RU 31k routes, +BY+KZ 34k, +CIS 37k, +CN+IN+BR+TR+IR 101k = unusable).
@@ -246,7 +249,7 @@ def fetch_lists(versions, countries=DEFAULT_COUNTRIES):
     home = []
     for code in [c.strip().upper() for c in countries.split(",") if c.strip()]:
         for version in versions:
-            home += fetch_nets(COUNTRY_URL.format(code, f"ipv{version}"), 10)
+            home += fetch_nets(COUNTRY_URL[version].format(code.lower()), 10)
     return home, fetch_providers()
 
 

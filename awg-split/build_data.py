@@ -46,7 +46,7 @@ def main():
     index = {"generated": generated, "providers": list(M.PROVIDERS), "presets": {}, "files": {}}
     for preset, countries in PRESETS.items():
         home = [n for code in countries.split(",") for v in (4, 6)
-                for n in M.fetch_nets(M.COUNTRY_URL.format(code, f"ipv{v}"), 10)]
+                for n in M.fetch_nets(M.COUNTRY_URL[v].format(code.lower()), 10)]
         index["presets"][preset] = countries
         for mode, limits in BUILDS.items():
             for limit in limits:
